@@ -1,0 +1,52 @@
+{
+  "title": "Sample quiz",
+  "description": "Shows every question type. Copy it to make your own.",
+  "settings": {
+    "timeLimit": 20,
+    "scoring": "speed",
+    "points": 1000
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Mars", "Jupiter", "Mercury"],
+      "answer": 1,
+      "explanation": "Iron oxide (rust) on its surface makes Mars look red."
+    },
+    {
+      "type": "truefalse",
+      "question": "An octopus has three hearts.",
+      "answer": true
+    },
+    {
+      "type": "multi",
+      "question": "Which of these are mammals?",
+      "options": ["Dolphin", "Shark", "Bat", "Penguin"],
+      "answer": [0, 2],
+      "partial": true
+    },
+    {
+      "type": "text",
+      "question": "What is the capital of Australia?",
+      "answer": ["Canberra"],
+      "timeLimit": 30
+    },
+    {
+      "type": "number",
+      "question": "In what year did the first person walk on the Moon?",
+      "answer": 1969,
+      "closest": true,
+      "scoring": "fixed",
+      "points": 500,
+      "explanation": "Closest guess wins the points."
+    },
+    {
+      "type": "choice",
+      "question": "Double points! How many sides does a hexagon have?",
+      "options": ["5", "6", "7", "8"],
+      "answer": 1,
+      "points": 2000
+    }
+  ]
+}
