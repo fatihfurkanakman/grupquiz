@@ -18,6 +18,16 @@ GitHub Pages; players connect browser-to-browser with PeerJS. No build step, no 
 
 `README.md` in the repo root is the human-facing guide (quiz format, publishing). Keep it in sync when behaviour changes.
 
+## Session roles
+
+The owner uses **one main chat for the site's structure and code**, and **separate chats for individual quizzes**.
+In a quiz chat:
+- Only add or edit files in `quizzes/` (the quiz JSON, `quizzes/index.json`, images in `quizzes/images/`).
+- Don't change `js/`, `css/`, the HTML pages or these docs. If a quiz needs something the site can't do
+  (a new question type, a new setting), tell the owner to ask for it in the main chat.
+- Follow docs/quiz-format.md. Check the quiz with `validateQuiz` (see that doc) before pushing.
+- Quiz files are public: don't put anything private in them without the owner's OK.
+
 ## Working rules
 
 - **Pushing to `main` deploys the live site** (Pages rebuilds in ~1 min). The owner has approved pushing changes
