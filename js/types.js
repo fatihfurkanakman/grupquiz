@@ -188,3 +188,46 @@ export function validateQuiz(quiz) {
   if (s && !['speed', 'fixed'].includes(s)) errors.push('settings.scoring must be "speed" or "fixed"');
   return errors;
 }
+
+function shuffled(list) {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = crypto.getRandomValues(new Uint32Array(1))[0] % (i + 1);
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+// Shuffle a question's options and remap the answer indexes to match.
+function shuffleOptions(q) {
+  if (!['choice', 'multi'].includes(q.type)) return q;
+  const order = shuffled(q.options.map((_, i) => i)); // order[newIndex] = oldIndex
+  const remap = (old) => order.indexOf(old);
+  return {
+    ...q,
+    options: order.map((i) => q.options[i]),
+    answer: Array.isArray(q.answer) ? q.answer.map(remap) : remap(q.answer),
+  };
+}
+
+// Builds the quiz actually played, from a validated quiz file and the admin's choices:
+//   { count, shuffleQuestions, shuffleOptions, timeLimit, scoring, points, overrideAll, showAnswers }
+export function prepareQuiz(quiz, opts) {
+  let questions = quiz.questions.map((q) => ({ ...q }));
+  const count = Math.max(1, Math.min(opts.count || questions.length, questions.length));
+  if (count < questions.length) {
+    // Pick a random subset; keep the file's order unless shuffling.
+    const keep = new Set(shuffled(questions.map((_, i) => i)).slice(0, count));
+    questions = questions.filter((_, i) => keep.has(i));
+  }
+  if (opts.shuffleQuestions) questions = shuffled(questions);
+  if (opts.shuffleOptions) questions = questions.map(shuffleOptions);
+  if (opts.overrideAll) {
+    questions = questions.map(({ timeLimit, scoring, points, ...q }) => q);
+  }
+  return {
+    ...quiz,
+    questions,
+    settings: { timeLimit: opts.timeLimit, scoring: opts.scoring, points: opts.points, showAnswers: opts.showAnswers },
+  };
+}

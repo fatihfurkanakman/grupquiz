@@ -3,15 +3,31 @@
 A small multiplayer quiz for friends. Everyone plays on their own phone or laptop.
 It's a static site (GitHub Pages); players connect straight to the host's browser with [PeerJS](https://peerjs.com).
 
+## Two pages
+
+| Page | Address | Who uses it |
+|------|---------|-------------|
+| Guest page | `https://<you>.github.io/grupquiz/` | Friends: enter the room code and a name |
+| Admin page | `https://<you>.github.io/grupquiz/admin.html` | The person running the game |
+
+Both admins and guests pick a temporary name for each game; there are no accounts.
+The admin page isn't linked from the guest page, but it isn't password-protected either: anyone who knows the address can host their own game.
+
 ## How a game works
 
-1. The host opens the site, clicks **Host a game**, picks a quiz and gets a 4-letter room code.
-2. Friends open the site (or the invite link), enter the code and their name.
-3. The host clicks **Start quiz**. Each question closes when everyone has answered or time runs out.
-   Then everyone sees the right answer, who answered what, and the scores.
+1. The admin opens `admin.html`, picks a quiz, and adjusts the game settings:
+   - their name, and whether they play too or only run the game
+   - how many questions (fewer than the quiz has = a random selection)
+   - seconds per question, scoring style and points
+   - whether those settings override the per-question values in the quiz file
+   - shuffle question order / answer options
+   - whether everyone sees each other's answers after a question (the admin always does)
+2. **Create room** gives a 4-letter code and an invite link to the guest page.
+3. Guests join, the admin clicks **Start quiz**. Each question closes when everyone has answered or time runs out;
+   then the right answer and scores are shown, and the admin moves on with **Next question** (or **End quiz** early).
 
-The host's browser runs the game, so **the host must keep the tab open** until the end.
-If a player's phone sleeps or reloads, they rejoin with the same name and keep their score.
+The admin's browser runs the game, so **the admin must keep the tab open** until the end.
+If a guest's phone sleeps or reloads, they rejoin with the same name and keep their score.
 
 ## Publishing on GitHub Pages
 
@@ -28,7 +44,7 @@ After a minute the site is at `https://<your-username>.github.io/grupquiz/`.
      { "file": "movies.json", "title": "Movie night", "description": "20 film questions" }
    ]
    ```
-3. Commit and push. To try a quiz before publishing, the host screen also has **Load a quiz file from this device**.
+3. Commit and push. To try a quiz before publishing, the admin page also has **Load a quiz file from this device**.
 
 The site checks the file when it loads and lists any mistakes with the question numbers.
 
@@ -45,13 +61,14 @@ The site checks the file when it loads and lists any mistakes with the question 
 }
 ```
 
-**Settings** (defaults for the whole quiz; every one can be overridden on a single question):
+**Settings** (the starting values on the admin screen; a single question can override them unless the admin ticks "Use these settings for every question"):
 
 | Field       | Meaning                                                                                         | Default |
 |-------------|-------------------------------------------------------------------------------------------------|---------|
 | `timeLimit` | Seconds per question. `0` = no timer (host closes it).                                           | `20`    |
 | `scoring`   | `"speed"`: faster correct answers score more (full points instantly, half at the buzzer). `"fixed"`: always the same points. | `"speed"` |
 | `points`    | Points for a fully correct answer.                                                              | `1000` for speed, `1` for fixed |
+| `showAnswers` | Show everyone's answers after each question.                                                  | `true`  |
 
 **Fields on any question:** `type`, `question`, plus optionally `image` (a URL, or a path like `quizzes/images/cat.jpg`),
 `explanation` (shown after the answer), `timeLimit`, `scoring`, `points`.
@@ -68,8 +85,10 @@ The site checks the file when it loads and lists any mistakes with the question 
 
 ## Files
 
-- `index.html`, `css/style.css`: page and styling
-- `js/app.js`: screens, host game logic, scoring and networking
+- `index.html` + `js/guest.js`: guest page (join and play)
+- `admin.html` + `js/admin.js`: admin page (quiz choice, settings, runs the game and scoring)
+- `js/common.js`: screens shared by both pages (question, results, scores)
+- `css/style.css`: styling
 - `js/types.js`: question types (add a new type here)
 - `quizzes/`: quiz files and images
 
