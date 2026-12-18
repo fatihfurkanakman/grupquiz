@@ -98,6 +98,19 @@
       ],
       "answer": 0,
       "explanation": "In all competitions Semih Şentürk and Mateja Kežman scored 19 each, Alex 18 and Deivid 17 (Transfermarkt). The season of the Champions League quarter-final run."
+    },
+    {
+      "type": "choice",
+      "question": "Galatasaray 2012-13: who scored the most goals in this jersey?",
+      "image": "quizzes/images/superlig-jerseys/galatasaray-2012-13.jpg",
+      "options": [
+        "Burak Yılmaz",
+        "Wesley Sneijder",
+        "Didier Drogba",
+        "Umut Bulut"
+      ],
+      "answer": 0,
+      "explanation": "Burak Yılmaz scored 32 in all competitions, including 8 in the Champions League. Umut Bulut had 15, Drogba 6 and Sneijder 4 (both arrived in January)."
     }
   ]
 }
