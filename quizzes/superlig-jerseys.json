@@ -85,6 +85,19 @@
       ],
       "answer": 0,
       "explanation": "Turgay Bahadır scored 10 in all competitions (7 league + 3 cup). Ozan İpek and Pablo Batalla had 9 each and were joint top scorers in the league with 8. Sercan Yıldırım had 7."
+    },
+    {
+      "type": "choice",
+      "question": "Fenerbahçe 2007-08: which pair were the top two scorers in this jersey?",
+      "image": "quizzes/images/superlig-jerseys/fenerbahce-2007-08.jpg",
+      "options": [
+        "Mateja Kežman & Semih Şentürk",
+        "Alex & Mateja Kežman",
+        "Deivid & Semih Şentürk",
+        "Alex & Deivid"
+      ],
+      "answer": 0,
+      "explanation": "In all competitions Semih Şentürk and Mateja Kežman scored 19 each, Alex 18 and Deivid 17 (Transfermarkt). The season of the Champions League quarter-final run."
     }
   ]
 }
