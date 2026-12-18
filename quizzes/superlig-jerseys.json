@@ -111,6 +111,19 @@
       ],
       "answer": 0,
       "explanation": "Burak Yılmaz scored 32 in all competitions, including 8 in the Champions League. Umut Bulut had 15, Drogba 6 and Sneijder 4 (both arrived in January)."
+    },
+    {
+      "type": "choice",
+      "question": "Beşiktaş 2016-17: who scored the most goals in this jersey?",
+      "image": "quizzes/images/superlig-jerseys/besiktas-2016-17.jpg",
+      "options": [
+        "Cenk Tosun",
+        "Vincent Aboubakar",
+        "Talisca",
+        "Ricardo Quaresma"
+      ],
+      "answer": 0,
+      "explanation": "Cenk Tosun scored 24 in all competitions in the back-to-back title season. Vincent Aboubakar had 19, Talisca 17 and Ricardo Quaresma 6."
     }
   ]
 }
