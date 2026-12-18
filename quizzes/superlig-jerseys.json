@@ -12,9 +12,27 @@
       "type": "choice",
       "question": "Galatasaray 2000-01: who scored the most goals in this jersey?",
       "image": "quizzes/images/superlig-jerseys/galatasaray-2000-01.jpg",
-      "options": ["Mario Jardel", "Gheorghe Hagi", "Hakan Şükür", "Hasan Şaş"],
+      "options": [
+        "Mario Jardel",
+        "Gheorghe Hagi",
+        "Hakan Şükür",
+        "Hasan Şaş"
+      ],
       "answer": 0,
       "explanation": "Jardel scored 34 in all competitions, including the golden goal in the UEFA Super Cup against Real Madrid. Hagi had 13, Hasan Şaş 10. Hakan Şükür was at Inter and Parma that season."
+    },
+    {
+      "type": "choice",
+      "question": "Beşiktaş 2002-03: who scored the most goals in this jersey?",
+      "image": "quizzes/images/superlig-jerseys/besiktas-2002-03.jpg",
+      "options": [
+        "İlhan Mansız",
+        "Sergen Yalçın",
+        "Pascal Nouma",
+        "Daniel Pancu"
+      ],
+      "answer": 0,
+      "explanation": "İlhan Mansız scored 14 in all competitions in the centenary title season. Sergen Yalçın had 12, Daniel Pancu 11, Pascal Nouma 5."
     }
   ]
 }
