@@ -124,6 +124,19 @@
       ],
       "answer": 0,
       "explanation": "Cenk Tosun scored 24 in all competitions in the back-to-back title season. Vincent Aboubakar had 19, Talisca 17 and Ricardo Quaresma 6."
+    },
+    {
+      "type": "choice",
+      "question": "Trabzonspor 2021-22: who scored the most goals in this jersey?",
+      "image": "quizzes/images/superlig-jerseys/trabzonspor-2021-22.jpg",
+      "options": [
+        "Andreas Cornelius",
+        "Anthony Nwakaeme",
+        "Anastasios Bakasetas",
+        "Marek Hamšík"
+      ],
+      "answer": 0,
+      "explanation": "Andreas Cornelius scored 17 in all competitions in the title season, the club's first in 38 years. Anthony Nwakaeme had 15, Anastasios Bakasetas 9 and Marek Hamšík 2."
     }
   ]
 }
