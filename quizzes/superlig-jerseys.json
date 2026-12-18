@@ -33,6 +33,19 @@
       ],
       "answer": 0,
       "explanation": "İlhan Mansız scored 14 in all competitions in the centenary title season. Sergen Yalçın had 12, Daniel Pancu 11, Pascal Nouma 5."
+    },
+    {
+      "type": "choice",
+      "question": "Galatasaray 2004-05: who scored the most goals in this jersey?",
+      "image": "quizzes/images/superlig-jerseys/galatasaray-2004-05.jpg",
+      "options": [
+        "Hakan Şükür",
+        "Necati Ateş",
+        "Ümit Karan",
+        "Hasan Kabze"
+      ],
+      "answer": 0,
+      "explanation": "Hakan Şükür scored 21 in all competitions in the centenary-kit season. Necati Ateş had 19, Hasan Kabze 8 and Ümit Karan 2 before moving to Ankaraspor mid-season."
     }
   ]
 }
