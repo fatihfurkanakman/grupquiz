@@ -46,6 +46,19 @@
       ],
       "answer": 0,
       "explanation": "Hakan Şükür scored 21 in all competitions in the centenary-kit season. Necati Ateş had 19, Hasan Kabze 8 and Ümit Karan 2 before moving to Ankaraspor mid-season."
+    },
+    {
+      "type": "choice",
+      "question": "Fenerbahçe 2006-07: who scored the most goals in this jersey?",
+      "image": "quizzes/images/superlig-jerseys/fenerbahce-2006-07.jpg",
+      "options": [
+        "Alex",
+        "Tuncay Şanlı",
+        "Mateja Kežman",
+        "Tümer Metin"
+      ],
+      "answer": 0,
+      "explanation": "Alex scored 20 in all competitions in the title-winning centenary season. Tuncay Şanlı had 16, Mateja Kežman 11 and Tümer Metin 10."
     }
   ]
 }
