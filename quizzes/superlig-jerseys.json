@@ -59,6 +59,19 @@
       ],
       "answer": 0,
       "explanation": "Alex scored 20 in all competitions in the title-winning centenary season. Tuncay Şanlı had 16, Mateja Kežman 11 and Tümer Metin 10."
+    },
+    {
+      "type": "choice",
+      "question": "Beşiktaş 2008-09: who scored the most goals in this jersey?",
+      "image": "quizzes/images/superlig-jerseys/besiktas-2008-09.jpg",
+      "options": [
+        "Bobô",
+        "Filip Hološko",
+        "Mert Nobre",
+        "Matías Delgado"
+      ],
+      "answer": 0,
+      "explanation": "Bobô scored 19 in all competitions in the double-winning season. Filip Hološko had 15, Mert Nobre 14 and Matías Delgado 8."
     }
   ]
 }
