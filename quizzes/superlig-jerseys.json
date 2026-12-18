@@ -1,0 +1,20 @@
+{
+  "title": "Süper Lig: top scorer in this jersey",
+  "description": "See a club's jersey from one season and guess who scored the most goals for them that season (all official competitions).",
+  "settings": {
+    "timeLimit": 20,
+    "scoring": "speed",
+    "points": 1000,
+    "showAnswers": true
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "question": "Galatasaray 2000-01: who scored the most goals in this jersey?",
+      "image": "quizzes/images/superlig-jerseys/galatasaray-2000-01.jpg",
+      "options": ["Mario Jardel", "Gheorghe Hagi", "Hakan Şükür", "Hasan Şaş"],
+      "answer": 0,
+      "explanation": "Jardel scored 34 in all competitions, including the golden goal in the UEFA Super Cup against Real Madrid. Hagi had 13, Hasan Şaş 10. Hakan Şükür was at Inter and Parma that season."
+    }
+  ]
+}
