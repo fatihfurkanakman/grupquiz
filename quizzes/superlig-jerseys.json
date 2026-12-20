@@ -13,12 +13,12 @@
       "question": "Galatasaray 2000-01: who scored the most goals in this jersey?",
       "image": "quizzes/images/superlig-jerseys/galatasaray-2000-01.jpg",
       "options": [
-        "Mario Jardel",
         "Gheorghe Hagi",
         "Hakan Şükür",
+        "Mario Jardel",
         "Hasan Şaş"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Jardel scored 34 in all competitions, including the golden goal in the UEFA Super Cup against Real Madrid. Hagi had 13, Hasan Şaş 10. Hakan Şükür was at Inter and Parma that season."
     },
     {
@@ -39,12 +39,12 @@
       "question": "Galatasaray 2004-05: who scored the most goals in this jersey?",
       "image": "quizzes/images/superlig-jerseys/galatasaray-2004-05.jpg",
       "options": [
-        "Hakan Şükür",
         "Necati Ateş",
         "Ümit Karan",
-        "Hasan Kabze"
+        "Hasan Kabze",
+        "Hakan Şükür"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Hakan Şükür scored 21 in all competitions in the centenary-kit season. Necati Ateş had 19, Hasan Kabze 8 and Ümit Karan 2 before moving to Ankaraspor mid-season."
     },
     {
@@ -52,12 +52,12 @@
       "question": "Fenerbahçe 2006-07: who scored the most goals in this jersey?",
       "image": "quizzes/images/superlig-jerseys/fenerbahce-2006-07.jpg",
       "options": [
-        "Alex",
         "Tuncay Şanlı",
+        "Alex",
         "Mateja Kežman",
         "Tümer Metin"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Alex scored 20 in all competitions in the title-winning centenary season. Tuncay Şanlı had 16, Mateja Kežman 11 and Tümer Metin 10."
     },
     {
@@ -65,12 +65,12 @@
       "question": "Beşiktaş 2008-09: who scored the most goals in this jersey?",
       "image": "quizzes/images/superlig-jerseys/besiktas-2008-09.jpg",
       "options": [
-        "Bobô",
         "Filip Hološko",
+        "Bobô",
         "Mert Nobre",
         "Matías Delgado"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Bobô scored 19 in all competitions in the double-winning season. Filip Hološko had 15, Mert Nobre 14 and Matías Delgado 8."
     },
     {
@@ -78,12 +78,12 @@
       "question": "Bursaspor 2009-10 (the title season): who scored the most goals in this jersey?",
       "image": "quizzes/images/superlig-jerseys/bursaspor-2009-10.jpg",
       "options": [
-        "Turgay Bahadır",
         "Ozan İpek",
         "Pablo Batalla",
-        "Sercan Yıldırım"
+        "Sercan Yıldırım",
+        "Turgay Bahadır"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Turgay Bahadır scored 10 in all competitions (7 league + 3 cup). Ozan İpek and Pablo Batalla had 9 each and were joint top scorers in the league with 8. Sercan Yıldırım had 7."
     },
     {
@@ -91,12 +91,12 @@
       "question": "Fenerbahçe 2007-08: which pair were the top two scorers in this jersey?",
       "image": "quizzes/images/superlig-jerseys/fenerbahce-2007-08.jpg",
       "options": [
-        "Mateja Kežman & Semih Şentürk",
         "Alex & Mateja Kežman",
         "Deivid & Semih Şentürk",
+        "Mateja Kežman & Semih Şentürk",
         "Alex & Deivid"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "In all competitions Semih Şentürk and Mateja Kežman scored 19 each, Alex 18 and Deivid 17 (Transfermarkt). The season of the Champions League quarter-final run."
     },
     {
@@ -117,12 +117,12 @@
       "question": "Beşiktaş 2016-17: who scored the most goals in this jersey?",
       "image": "quizzes/images/superlig-jerseys/besiktas-2016-17.jpg",
       "options": [
-        "Cenk Tosun",
         "Vincent Aboubakar",
         "Talisca",
-        "Ricardo Quaresma"
+        "Ricardo Quaresma",
+        "Cenk Tosun"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Cenk Tosun scored 24 in all competitions in the back-to-back title season. Vincent Aboubakar had 19, Talisca 17 and Ricardo Quaresma 6."
     },
     {
@@ -130,12 +130,12 @@
       "question": "Trabzonspor 2021-22: who scored the most goals in this jersey?",
       "image": "quizzes/images/superlig-jerseys/trabzonspor-2021-22.jpg",
       "options": [
-        "Andreas Cornelius",
         "Anthony Nwakaeme",
+        "Andreas Cornelius",
         "Anastasios Bakasetas",
         "Marek Hamšík"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Andreas Cornelius scored 17 in all competitions in the title season, the club's first in 38 years. Anthony Nwakaeme had 15, Anastasios Bakasetas 9 and Marek Hamšík 2."
     }
   ]
