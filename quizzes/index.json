@@ -8,5 +8,10 @@
     "file": "superlig-jerseys.json",
     "title": "Süper Lig: top scorer in this jersey",
     "description": "Guess the season's top scorer from the club's jersey."
+  },
+  {
+    "file": "acronyms.json",
+    "title": "Science & tech acronyms",
+    "description": "Everyone uses them, but what do they actually stand for?"
   }
 ]
