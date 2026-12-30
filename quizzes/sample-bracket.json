@@ -1,0 +1,23 @@
+{
+  "mode": "bracket",
+  "title": "Best snack",
+  "description": "Sample bracket: the group votes its way to the ultimate snack.",
+  "settings": {
+    "timeLimit": 15,
+    "showVotes": true
+  },
+  "items": [
+    "Pizza",
+    "Popcorn",
+    "Simit",
+    "Chips",
+    "Baklava",
+    "Lahmacun",
+    "Chocolate",
+    "Ice cream",
+    "Pretzel",
+    "Nachos",
+    "Börek",
+    "Cheesecake"
+  ]
+}

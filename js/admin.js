@@ -1,5 +1,7 @@
-import { h, PREFIX, PEER_OPTS, DEFAULT_TIME, show, randomCode, safeSend, joinUrl, PlayerView } from './common.js';
-import { TYPES, validateQuiz, prepareQuiz } from './types.js';
+import { h, DEFAULT_TIME, show } from './common.js';
+import { Room } from './room.js';
+import { TYPES, validateQuiz, prepareQuiz, shuffled } from './types.js';
+import { BracketHost, isBracket, validateBracket, bracketItems, bracketSizes, roundName, DEFAULT_VOTE_TIME } from './bracket.js';
 
 /* ================================================================
    Admin step 1: choose a quiz
@@ -15,12 +17,12 @@ async function adminHome(error) {
   } });
 
   function pickQuiz(quiz) {
-    const errors = validateQuiz(quiz);
+    const errors = isBracket(quiz) ? validateBracket(quiz) : validateQuiz(quiz);
     if (errors.length) {
       err.replaceChildren(h('p', {}, 'This quiz has problems:'), h('ul', {}, errors.map((e) => h('li', {}, e))));
       return;
     }
-    gameSettings(quiz);
+    isBracket(quiz) ? bracketSettings(quiz) : gameSettings(quiz);
   }
 
   show(h('section', { class: 'card' },
@@ -121,90 +123,87 @@ function gameSettings(quiz) {
         overrideAll: overrideIn.checked, shuffleQuestions: shuffleQIn.checked,
         shuffleOptions: shuffleOIn.checked, showAnswers: showAnsIn.checked,
       });
-      new Host(game, name, playIn.checked).start();
+      new QuizHost(game, name, playIn.checked).start();
     } }, 'Create room')));
 }
 
 /* ================================================================
-   Host: runs the game. All scoring happens here.
+   Admin step 2 (bracket): name + bracket settings
    ================================================================ */
-class Host {
+function bracketSettings(data) {
+  const all = bracketItems(data);
+  const def = data.settings || {};
+  const saved = JSON.parse(localStorage.getItem('qn-admin') || '{}');
+
+  const nameIn = h('input', { class: 'input', maxlength: 20, placeholder: 'e.g. Quizmaster', value: saved.name || '' });
+  const playIn = h('input', { type: 'checkbox', checked: saved.play ?? true });
+  const sizes = bracketSizes(all.length);
+  const sizeIn = h('select', { class: 'input' }, sizes.map((n) =>
+    h('option', { value: String(n) }, n === all.length && (n & (n - 1)) !== 0 ? `All ${n} (some get a free pass)` : `${roundName(n)}: ${n} options`)));
+  sizeIn.value = String(sizes.includes(def.size) ? def.size : sizes[sizes.length - 1]);
+  const timeIn = h('input', { class: 'input', type: 'number', min: 0, max: 600, value: def.timeLimit ?? DEFAULT_VOTE_TIME });
+  const votesIn = h('input', { type: 'checkbox', checked: def.showVotes ?? true });
+  const err = h('p', { class: 'error', role: 'alert' });
+  const check = (input, text, hint) => h('label', { class: 'check' }, input, h('span', {}, text, hint ? h('span', { class: 'muted small block' }, hint) : null));
+  const matchesNote = h('p', { class: 'muted small' });
+  const updateNote = () => {
+    const n = Number(sizeIn.value);
+    matchesNote.textContent = `${n - 1} matchups in total.` + (n < all.length ? ` ${n} of the ${all.length} options are picked at random.` : '');
+  };
+  sizeIn.addEventListener('change', updateNote);
+  updateNote();
+
+  show(h('section', { class: 'card' },
+    h('button', { class: 'link back', onclick: () => adminHome() }, '← Choose another quiz'),
+    h('p', { class: 'eyebrow' }, 'Admin · Bracket'),
+    h('h2', {}, data.title || 'Untitled bracket'),
+    data.description ? h('p', { class: 'muted' }, data.description) : null,
+    h('p', { class: 'muted small' }, `${all.length} options. Everyone votes on each matchup; the majority goes through. A tie waits until someone changes their vote.`),
+
+    h('h3', {}, 'You'),
+    h('label', { class: 'label' }, 'Your name (just for this game)', nameIn),
+    check(playIn, 'I\'m voting too', 'Untick to only run the game.'),
+
+    h('h3', {}, 'Bracket'),
+    h('div', { class: 'grid2' },
+      h('label', { class: 'label' }, 'Size', sizeIn),
+      h('label', { class: 'label' }, 'Seconds per vote (0 = no timer)', timeIn)),
+    matchesNote,
+    check(votesIn, 'Show who voted for what after each matchup', 'Untick to show only the vote counts. You always see the names.'),
+    err,
+    h('button', { class: 'btn big', onclick: () => {
+      const name = nameIn.value.trim();
+      const timeLimit = Number(timeIn.value);
+      if (!name) { err.textContent = 'Pick a name for yourself.'; return nameIn.focus(); }
+      if (!(timeLimit >= 0 && timeLimit <= 600)) { err.textContent = 'Seconds per vote must be between 0 and 600.'; return timeIn.focus(); }
+      localStorage.setItem('qn-admin', JSON.stringify({ name, play: playIn.checked }));
+      new BracketHost({
+        title: data.title || 'Bracket',
+        items: shuffled(all).slice(0, Number(sizeIn.value)),
+        adminName: name, playing: playIn.checked, timeLimit,
+        showVotes: votesIn.checked, onExit: () => adminHome(),
+      }).start();
+    } }, 'Create room')));
+}
+
+/* ================================================================
+   QuizHost: runs a quiz game. All scoring happens here.
+   ================================================================ */
+class QuizHost extends Room {
   constructor(quiz, adminName, playing) {
-    this.adminName = adminName;
+    super({ title: quiz.title || 'Quiz', adminName, playing, onExit: () => adminHome(), startLabel: 'Start quiz', endLabel: 'End quiz' });
     this.quiz = quiz;
     this.settings = quiz.settings || {};
-    this.players = new Map(); // token -> player
-    this.phase = 'lobby';
     this.qIndex = -1;
-    if (playing) {
-      this.me = { token: 'host', name: adminName, score: 0, answers: [], connected: true, isHost: true };
-      this.me.conn = { open: true, send() {} }; // the host's own screen is redrawn by refresh()
-      this.players.set('host', this.me);
-    }
   }
 
-  start() {
-    show(h('section', { class: 'card center' }, h('p', {}, 'Creating room…'), h('div', { class: 'spinner' })));
-    this.code = randomCode();
-    this.peer = new Peer(PREFIX + this.code, PEER_OPTS);
-    this.peer.on('open', () => this.buildUi());
-    this.peer.on('connection', (conn) => {
-      conn.on('data', (m) => this.onMsg(conn, m));
-      conn.on('close', () => this.onClose(conn));
-      conn.on('error', () => this.onClose(conn));
-    });
-    this.peer.on('disconnected', () => { if (!this.peer.destroyed) this.peer.reconnect(); });
-    this.peer.on('error', (e) => {
-      console.warn('host peer error', e.type, e);
-      if (e.type === 'unavailable-id' && !this.ui) { this.peer.destroy(); return this.start(); } // code taken: pick another
-      if (e.type === 'peer-unavailable') return; // harmless
-      if (!this.ui) {
-        show(h('section', { class: 'card center' }, h('p', { class: 'error' }, `Could not create a room (${e.type}). Check your internet and try again.`),
-          h('button', { class: 'btn', onclick: () => this.start() }, 'Retry')));
-      }
-    });
-    window.onbeforeunload = () => 'Leaving will end the game for everyone.';
+  initPlayer(p) { p.score = 0; p.answers = []; }
+
+  onGameMsg(token, m) {
+    if (m.t === 'answer') this.answer(token, m);
   }
 
-  /* ---------- messages from players ---------- */
-  onMsg(conn, m) {
-    if (!m || typeof m !== 'object') return;
-    if (m.t === 'join') this.join(conn, m);
-    else if (m.t === 'answer') this.answer(conn.playerToken, m);
-  }
-
-  join(conn, m) {
-    const name = String(m.name || '').trim().slice(0, 20);
-    const token = String(m.token || '').slice(0, 64);
-    if (!name || !token || token === 'host') return safeSend(conn, { t: 'error', msg: 'Please enter a valid name.' });
-    let p = this.players.get(token);
-    if (!p) {
-      const taken = [this.adminName, ...[...this.players.values()].map((x) => x.name)];
-      if (taken.some((x) => x.toLowerCase() === name.toLowerCase())) {
-        safeSend(conn, { t: 'error', msg: `Someone is already called "${name}". Pick another name.` });
-        setTimeout(() => conn.close(), 500);
-        return;
-      }
-      p = { token, name, score: 0, answers: [], connected: true };
-      this.players.set(token, p);
-    } else if (p.conn && p.conn !== conn) {
-      try { p.conn.close(); } catch {}
-    }
-    p.conn = conn;
-    p.connected = true;
-    conn.playerToken = token;
-    this.broadcast();
-  }
-
-  onClose(conn) {
-    const p = this.players.get(conn.playerToken);
-    if (!p || p.conn !== conn) return;
-    p.conn = null;
-    p.connected = false;
-    if (this.phase === 'lobby') this.players.delete(p.token);
-    this.broadcast();
-    this.maybeAutoReveal();
-  }
+  onPlayerLeft() { this.maybeAutoReveal(); }
 
   answer(token, m) {
     const p = this.players.get(token);
@@ -221,7 +220,8 @@ class Host {
 
   /* ---------- game flow ---------- */
   current() { return this.quiz.questions[this.qIndex]; }
-  connected() { return [...this.players.values()].filter((p) => p.connected); }
+
+  begin() { this.next(); }
 
   next() {
     this.qIndex++;
@@ -284,15 +284,12 @@ class Host {
     });
   }
 
-  stateFor(p, forAdmin = false) {
-    const s = { t: 'state', phase: this.phase, title: this.quiz.title || 'Quiz', qIndex: this.qIndex, total: this.quiz.questions.length };
-    if (p) s.you = { name: p.name, score: p.score };
-    s.host = this.adminName;
-    if (forAdmin) s.admin = true;
-    if (this.phase === 'lobby') {
-      s.players = this.connected().map((x) => ({ name: x.name }));
-      return s;
-    }
+  gameState(s, p, forAdmin) {
+    s.mode = 'quiz';
+    s.qIndex = this.qIndex;
+    s.total = this.quiz.questions.length;
+    if (p) s.you.score = p.score;
+    if (this.phase === 'lobby') return;
     const q = this.current();
     if (q) s.question = { type: q.type, question: q.question, image: q.image, ...TYPES[q.type].public(q) };
     if (this.phase === 'question') {
@@ -316,62 +313,18 @@ class Host {
     } else if (this.phase === 'end') {
       s.leaderboard = this.board();
     }
-    return s;
   }
 
-  broadcast() {
-    for (const p of this.players.values()) if (p.conn && !p.isHost) safeSend(p.conn, this.stateFor(p));
-    this.refresh();
-  }
-
-  /* ---------- host screen ---------- */
-  buildUi() {
-    if (this.ui) return; // peer re-opened after a reconnect
-    this.ui = {
-      bar: h('div', { class: 'hostbar' }),
-      view: h('div'),
-    };
-    this.view = new PlayerView(this.ui.view, (m) => this.answer('host', m), { interactive: !!this.me });
-    show(this.ui.bar, this.ui.view);
-    this.refresh();
-  }
-
-  refresh() {
-    if (!this.ui) return;
-    this.view.render(this.stateFor(this.me, true));
-    const n = this.connected().length;
-    const url = joinUrl(this.code);
-    const copyBtn = h('button', { class: 'btn small secondary', onclick: async () => {
-      try { await navigator.clipboard.writeText(url); copyBtn.textContent = 'Copied!'; } catch { prompt('Copy this link:', url); }
-    } }, 'Copy invite link');
-    const endBtn = h('button', { class: 'link small', onclick: () => {
-      if (confirm('End the quiz now and show the final results?')) this.finish();
-    } }, 'End quiz');
-    let controls;
-    if (this.phase === 'lobby') {
-      controls = h('button', { class: 'btn', disabled: n === 0, onclick: () => this.next() }, 'Start quiz');
-    } else if (this.phase === 'question') {
-      controls = h('div', { class: 'row' }, endBtn, h('button', { class: 'btn secondary', onclick: () => this.reveal() }, 'Close question'));
-    } else if (this.phase === 'reveal') {
-      const last = this.qIndex + 1 >= this.quiz.questions.length;
-      controls = h('div', { class: 'row' }, last ? null : endBtn,
-        h('button', { class: 'btn', onclick: () => this.next() }, last ? 'Show final results' : 'Next question'));
-    } else {
-      controls = h('button', { class: 'btn secondary', onclick: () => {
-        try { this.peer.destroy(); } catch {}
-        adminHome();
-      } }, 'New game');
+  /* ---------- admin bar ---------- */
+  controls(endBtn) {
+    if (this.phase === 'question') {
+      return h('div', { class: 'row' }, endBtn, h('button', { class: 'btn secondary', onclick: () => this.reveal() }, 'Close question'));
     }
-    this.ui.bar.replaceChildren(
-      h('div', { class: 'hostbar-info' },
-        h('span', { class: 'muted small' }, 'Room'),
-        h('span', { class: 'room-code' }, this.code),
-        this.phase === 'lobby' ? copyBtn : null,
-        h('span', { class: 'muted small' }, `${n} online`)),
-      controls);
+    const last = this.qIndex + 1 >= this.quiz.questions.length;
+    return h('div', { class: 'row' }, last ? null : endBtn,
+      h('button', { class: 'btn', onclick: () => this.next() }, last ? 'Show final results' : 'Next question'));
   }
 }
-
 
 /* ================================================================
    Boot

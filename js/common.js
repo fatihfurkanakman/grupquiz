@@ -1,5 +1,6 @@
 import { h } from './dom.js';
 import { TYPES } from './types.js';
+import { BracketView } from './bracket-view.js';
 export { h };
 
 // Room codes become PeerJS ids with this prefix. Change it if you fork the site,
@@ -51,6 +52,10 @@ export class PlayerView {
 
   render(s) {
     this.state = s;
+    if (s.mode === 'bracket' && s.phase !== 'lobby') {
+      this.bracket ??= new BracketView(this);
+      return this.bracket.render(s);
+    }
     const key = `${s.phase}:${s.qIndex}:${s.you?.answered ? 1 : 0}`;
     // Same question still open: only refresh counters, so typing isn't interrupted.
     if (key === this.key && s.phase === 'question') return this.updateCounts(s);
@@ -71,7 +76,8 @@ export class PlayerView {
     return h('section', { class: 'card center' },
       h('h2', {}, s.title),
       s.host ? h('p', { class: 'muted small' }, `Hosted by ${s.host}`) : null,
-      s.admin ? h('p', {}, 'Share the room code. Press Start quiz when everyone is in.')
+      s.mode === 'bracket' ? h('p', { class: 'muted small' }, `Bracket · ${s.size} options · the group votes on each matchup`) : null,
+      s.admin ? h('p', {}, 'Share the room code. Press Start when everyone is in.')
         : h('p', {}, 'You\'re in! Waiting for the host to start…'),
       h('ul', { class: 'chips' }, s.players.map((p) => h('li', { class: p.name === s.you?.name ? 'chip me' : 'chip' }, p.name))),
       h('p', { class: 'muted small' }, `${s.players.length} player${s.players.length === 1 ? '' : 's'}`));

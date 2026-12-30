@@ -5,6 +5,11 @@
     "description": "Shows every question type. Copy it to make your own."
   },
   {
+    "file": "sample-bracket.json",
+    "title": "Sample bracket: Best snack",
+    "description": "Bracket game: vote on matchups until one snack is left. Copy it to make your own."
+  },
+  {
     "file": "superlig-jerseys.json",
     "title": "Süper Lig: top scorer in this jersey",
     "description": "Guess the season's top scorer from the club's jersey."

@@ -1,4 +1,4 @@
-# Quiz format and question types
+# Quiz and bracket formats
 
 The full author-facing reference is in `README.md` ("Quiz file format"). Summary for agents:
 
@@ -55,3 +55,18 @@ Add an entry to `TYPES` in `js/types.js` with:
 Then also: add it to `TYPE_NAMES` in `js/admin.js`, to the tables in `README.md` and this doc, to `quizzes/sample.json`,
 and to the e2e test's `answerAs` helper. If it has options that should shuffle, handle it in `shuffleOptions()`.
 Non-interactive screens (admin not playing) show `q.options` if present, otherwise nothing.
+
+## Bracket files
+
+A file with `"mode": "bracket"` is a bracket game (README.md "Bracket games" has the author-facing table):
+
+```json
+{ "mode": "bracket", "title": "…", "description": "…",
+  "settings": { "timeLimit": 15, "showVotes": true, "size": 16 },
+  "items": ["Pizza", { "name": "Baklava", "image": "quizzes/images/baklava.jpg" }] }
+```
+
+- `items`: ≥ 2, ≤ 256, unique names (case-insensitive). Images are shown square (`object-fit: cover`); prefer square-ish pictures.
+- `settings` only prefill the admin screen. `size` must be a power of 2 ≤ item count, or the item count itself.
+- Validated by `validateBracket()` in js/bracket.js (the admin page shows the errors with item numbers).
+- Example: `quizzes/sample-bracket.json`.

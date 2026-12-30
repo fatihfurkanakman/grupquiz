@@ -189,7 +189,7 @@ export function validateQuiz(quiz) {
   return errors;
 }
 
-function shuffled(list) {
+export function shuffled(list) {
   const a = [...list];
   for (let i = a.length - 1; i > 0; i--) {
     const j = crypto.getRandomValues(new Uint32Array(1))[0] % (i + 1);

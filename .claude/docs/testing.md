@@ -14,7 +14,8 @@ The pages are ES modules, so open them over http (not `file://`): http://localho
 ## End-to-end test
 
 ```bash
-node .claude/tests/e2e.js                                              # against http://localhost:8765/
+node .claude/tests/e2e.js                                              # quiz games, against http://localhost:8765/
+node .claude/tests/bracket-e2e.js                                      # bracket games
 BASE=https://fatihfurkanakman.github.io/grupquiz/ node .claude/tests/e2e.js   # against the live site
 ```
 
@@ -30,7 +31,12 @@ What it covers:
 
 It prints one line per check and exits non-zero on failure. Screenshots go to `$SHOTS` (default: the system temp dir).
 
-Not covered by the test (check by hand if you touch them): reconnect after reload, the timer running out with no answers,
+`bracket-e2e.js` covers: size choice, a 1–1 tie that waits and is broken by a changed vote (with countdown),
+switching votes, auto-close when everyone voted, voter names shown/hidden, a 0–0 deadlock settled by coin flip,
+champion + history, an odd-sized bracket with a bye and images (loaded via "Load a quiz file"), the timer running
+into a tie, and validation errors.
+
+Not covered by the quiz test (check by hand if you touch them): reconnect after reload, the timer running out with no answers,
 `number`/`closest` scoring, a wrong room code. An earlier version of the test covered all of these and they passed.
 To test one, write a short Playwright script in the same style.
 

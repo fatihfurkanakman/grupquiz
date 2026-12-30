@@ -83,10 +83,48 @@ The site checks the file when it loads and lists any mistakes with the question 
 | `text`      | Typed answer. `answer` = string or list of accepted strings. Case, accents and punctuation are ignored, and one typo is forgiven for answers of 5+ letters (`"typos": 0` to be strict). | `"answer": ["NYC", "New York"]` |
 | `number`    | `answer` = number. `tolerance`: how far off still counts. `"closest": true`: the closest guess(es) win. `unit` is shown to players. | `"answer": 1969, "closest": true` |
 
+### Bracket games
+
+A bracket is a different kind of game: no right answers, the group picks a favourite.
+Options are paired at random; everyone votes on each matchup (and can switch their vote until it closes);
+the majority goes through. Winners are paired at random again each round until one champion is left.
+
+- A **tie never advances anyone**: voting stays open, with the live counts shown, until someone changes their mind.
+  Once the tie is broken there's a 3-second countdown (cancelled if it's tied again). If the group is stuck,
+  the admin can settle it with a **Coin flip**.
+- If a round has an odd number of options, one random option goes through without a vote.
+- No points; the end screen shows the champion and the whole bracket.
+
+```json
+{
+  "mode": "bracket",
+  "title": "Best snack",
+  "description": "Optional",
+  "settings": { "timeLimit": 15, "showVotes": true },
+  "items": [
+    "Pizza",
+    { "name": "Baklava", "image": "quizzes/images/baklava.jpg" }
+  ]
+}
+```
+
+| Field | Meaning | Default |
+|-------|---------|---------|
+| `mode` | Must be `"bracket"` | — |
+| `items` | At least 2 options: plain names, or `{ "name", "image" }`. Names must be unique. Square images look best. | — |
+| `settings.timeLimit` | Seconds per vote. `0` = no timer (the admin closes each vote). | `15` |
+| `settings.showVotes` | Show who voted for what after each matchup (the admin always sees it). | `true` |
+| `settings.size` | Starting bracket size on the admin screen (a power of 2, or the item count). | all items |
+
+On the admin screen you pick the **size** (e.g. 16 of 40 options, chosen at random), seconds per vote, and whether names are shown.
+List the file in `quizzes/index.json` like any quiz; `quizzes/sample-bracket.json` is an example.
+
 ## Files
 
 - `index.html` + `js/guest.js`: guest page (join and play)
-- `admin.html` + `js/admin.js`: admin page (quiz choice, settings, runs the game and scoring)
+- `admin.html` + `js/admin.js`: admin page (quiz choice, settings, runs quiz games and scoring)
+- `js/room.js`: the shared room (joining, reconnecting, admin bar) used by both game kinds
+- `js/bracket.js` + `js/bracket-view.js`: bracket game logic and screens
 - `js/common.js`: screens shared by both pages (question, results, scores)
 - `css/style.css`: styling
 - `js/types.js`: question types (add a new type here)
