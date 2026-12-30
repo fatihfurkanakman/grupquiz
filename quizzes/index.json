@@ -18,5 +18,10 @@
     "file": "acronyms.json",
     "title": "Science & tech acronyms",
     "description": "Everyone uses them, but what do they actually stand for?"
+  },
+  {
+    "file": "hottest-women.json",
+    "title": "Hottest celebrity (women)",
+    "description": "128 famous women, one matchup at a time. Vote until one champion is left."
   }
 ]
