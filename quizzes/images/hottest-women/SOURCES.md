@@ -26,24 +26,24 @@ All files are tagged public domain or CC0 on Wikimedia Commons. Cropped and resi
 - Dua Lipa: https://commons.wikimedia.org/wiki/File:Dua_Lipa_VOA_interview_2021.jpg
 - Brie Larson: https://commons.wikimedia.org/wiki/File:Brie_Larson_at_Edwards_Air_Force_Base.png
 - Jennifer Aniston: https://commons.wikimedia.org/wiki/File:Jennifer_Aniston_2011_%28cropped%29.jpg
-- Shakira: https://commons.wikimedia.org/wiki/File:Shakira_at_Obama_Inaugural_%28cropped%29.jpg
+- Shakira: https://commons.wikimedia.org/wiki/File:SHARIKA_MEDELLIN_13_04_2025_%2843%29.jpg
 - Scarlett Johansson: https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_in_Kuwait_02_%28square%29.jpg
 - Natalie Portman: https://commons.wikimedia.org/wiki/File:Natalie_Portman_%2883rd_Academy_Awards%29_cropped.jpg
 - Jennifer Lopez: https://commons.wikimedia.org/wiki/File:210120-D-WD757-1975_-_Jennifer_Lopez_at_the_US_Capitol_%2850860511978%29.jpg
 - Katy Perry: https://commons.wikimedia.org/wiki/File:Katy_Perry_DNC_July_2016_%28cropped%29.jpg
 - Britney Spears: https://commons.wikimedia.org/wiki/File:Britney_Spears_NFL_Kickoff_2003_%28cropped%29.jpg
 - Lana Del Rey: https://commons.wikimedia.org/wiki/File:Lana_del_rey_in_2012.jpg
-- Mariah Carey: https://commons.wikimedia.org/wiki/File:Mariah_Carey3_Edwards_Dec_1998_cropped.jpg
+- Mariah Carey: https://commons.wikimedia.org/wiki/File:Mariah_Carey_Library_of_Congress_2023_%2853600169902%29.jpg
 - Demi Lovato: https://commons.wikimedia.org/wiki/File:Demi_Lovato_May_2013.jpg
-- Christina Aguilera: https://commons.wikimedia.org/wiki/File:Christina_Aguilera_2012_%28Cropped%29.jpg
+- Christina Aguilera: https://commons.wikimedia.org/wiki/File:Christina_Aguilera_hm_opening_Nov-2024-1.jpg
 - Paris Hilton: https://commons.wikimedia.org/wiki/File:Paris_Hilton_at_the_US_Capitol_%28cropped%29.jpg
 - Hilary Duff: https://commons.wikimedia.org/wiki/File:Hilary_Duff_at_Heart_Truth_2009_%28cropped2%29.jpg
 - Jessica Simpson: https://commons.wikimedia.org/wiki/File:Jessica_Simpson.jpg
 - Kim Kardashian: https://commons.wikimedia.org/wiki/File:Kim_Kardashian_2010.jpg
-- Carrie Underwood: https://commons.wikimedia.org/wiki/File:Carrie_Underwood_in_Iraq.jpg
+- Carrie Underwood: https://commons.wikimedia.org/wiki/File:Carrie_Underwood_performs_at_Donald_Trump%27s_second_inauguration.jpg
 - Kate Upton: https://commons.wikimedia.org/wiki/File:Kate_Upton_2011-02-16.jpg
-- Olivia Rodrigo: https://commons.wikimedia.org/wiki/File:Olivia_Rodrigo_with_Dr_Fauci_3_%28cropped%29.png
-- Zara Larsson: https://commons.wikimedia.org/wiki/File:Zara_Larsson_Midnight_Sun_European_Tour.jpg
+- Olivia Rodrigo: https://commons.wikimedia.org/wiki/File:The_Unraveled_Tour_Chicago_Night_2_%282%29_%28cropped%29.jpg
+- Zara Larsson: https://commons.wikimedia.org/wiki/File:Zara_Larson_nz.jpg
 - Alicia Keys: https://commons.wikimedia.org/wiki/File:Alicia_Keys.jpg
 - Nicki Minaj: https://commons.wikimedia.org/wiki/File:Nicki_Minaj_in_January_2026_%28cropped%29.jpg
 - Gwen Stefani: https://commons.wikimedia.org/wiki/File:Gwen_Stefani_at_US-Italy_State_Dinner_%28cropped%29.jpg
@@ -54,7 +54,7 @@ All files are tagged public domain or CC0 on Wikimedia Commons. Cropped and resi
 - Elizabeth Taylor: https://commons.wikimedia.org/wiki/File:Taylor%2C_Elizabeth_posed.jpg
 - Sophia Loren: https://commons.wikimedia.org/wiki/File:Sophia_Loren_-_1959.jpg
 - Brigitte Bardot: https://commons.wikimedia.org/wiki/File:Tradita_-_Brigitte_Bardot_%28cropped%29.png
-- Trish Stratus: https://commons.wikimedia.org/wiki/File:TrishStratusfree.jpg
+- Trish Stratus: https://commons.wikimedia.org/wiki/File:Trish_rumble_25.jpg
 - Jane Fonda: https://commons.wikimedia.org/wiki/File:Jane_Fonda_1963.jpg
 - Rita Hayworth: https://commons.wikimedia.org/wiki/File:Rita_Hayworth_1942_cropped.jpg
 - Audrey Hepburn: https://commons.wikimedia.org/wiki/File:Audrey_Hepburn_Roman_Holiday_cropped.jpg
@@ -75,12 +75,12 @@ All files are tagged public domain or CC0 on Wikimedia Commons. Cropped and resi
 - Olivia Culpo: https://commons.wikimedia.org/wiki/File:Miss_Universe_Olivia_Culpo_in_2013_%28cropped%29.jpg
 - Pokimane: https://commons.wikimedia.org/wiki/File:Pokimane_at_the_Creator_Economy_Caucus_launch%2C_2025_%28cropped%29.jpg
 - Alyssa Milano: https://commons.wikimedia.org/wiki/File:Alyssa_Milano_Liberty.jpg
-- Brooke Shields: https://commons.wikimedia.org/wiki/File:Brooke_Shields_cropped.jpg
+- Brooke Shields: https://commons.wikimedia.org/wiki/File:Brooke_Shields_%2854337789981%29.jpg
 - Meghan Markle: https://commons.wikimedia.org/wiki/File:Meghan_Markle_2014_%28cropped%29.jpg
 - Aryna Sabalenka: https://commons.wikimedia.org/wiki/File:Aryna_Sabalenka_Trophy_US_Open_2024_%28cropped%29.jpg
 - Victoria Beckham: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Chats_With_Singer_Beckham_During_London_Fashion_Week_Reception_at_Winfield_House_%2821525050285%29.jpg
 - Laverne Cox: https://commons.wikimedia.org/wiki/File:Laverne_Cox_at_L.A.%27s_Families_Belong_Together_March_%28cropped%29.jpg
-- Simone Biles: https://commons.wikimedia.org/wiki/File:Simone_Biles_in_2024.jpg
+- Simone Biles: https://commons.wikimedia.org/wiki/File:Simone_Biles_Olympic_Trials_24.jpg
 - Serena Williams: https://commons.wikimedia.org/wiki/File:Serena_Williams%2C_Family_Circle_Cup_2008.jpg
 - Sandra Bullock: https://commons.wikimedia.org/wiki/File:Leno_sandra_bullock.jpg
 - Mila Kunis: https://commons.wikimedia.org/wiki/File:Mila_Kunis_2011.jpg
@@ -98,7 +98,7 @@ All files are tagged public domain or CC0 on Wikimedia Commons. Cropped and resi
 - Sydney Sweeney: https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_in_77th_Primetime_Emmy_Awards.jpg
 - Emma Stone: https://commons.wikimedia.org/wiki/File:Emma_Stone_at_Venice_Film_Festival_for_%22Bugonia%22.jpg
 - Jessica Chastain: https://commons.wikimedia.org/wiki/File:Jessica_Chastain_TIFF_2015.jpg
-- Emilia Clarke: https://commons.wikimedia.org/wiki/File:Emilia_Clarke_at_the_2023_Harper%27s_Bazaar_Women_of_the_Year_Awards_%28cropped%29.jpg
+- Emilia Clarke: https://commons.wikimedia.org/wiki/File:Emilia_Clarke_and_Mitchell_Durdin_2026.jpg
 - Marion Cotillard: https://commons.wikimedia.org/wiki/File:Marion_Cotillard_tapis_rouge_c.jpg
 - Kaley Cuoco: https://commons.wikimedia.org/wiki/File:Kaley_Cuoco-Sweeting_January_2015.jpg
 - Adriana Lima: https://commons.wikimedia.org/wiki/File:Adriana_Lima_visited_Guantanamo%2C_with_other_Victoria%27s_Secret_models%2C_in_December_2007_%28cropped%29.jpg
@@ -130,3 +130,8 @@ All files are tagged public domain or CC0 on Wikimedia Commons. Cropped and resi
 - Julianne Hough: https://commons.wikimedia.org/wiki/File:Julianne_Hough_in_Swarovski_1_%28cropped%29.jpg
 - Freida Pinto: https://commons.wikimedia.org/wiki/File:Freida_Pinto_Goa_2010_%28cropped%29.jpg
 - Kelly Hu: https://commons.wikimedia.org/wiki/File:Kelly_Hu_cropped.jpg
+- Anitta: https://commons.wikimedia.org/wiki/File:Anitta_Porto_Alegre_Equilibrium_Tour_10.jpg
+- Jang Wonyoung (IVE): https://commons.wikimedia.org/wiki/File:Jang_Wonyoung_240513.jpg
+- Michelle Rodriguez: https://commons.wikimedia.org/wiki/File:Michelle_Rodriguez_on_USS_Hue_City_%28CG-66%29_2010-01-27_2.jpg
+- Avril Lavigne: https://commons.wikimedia.org/wiki/File:Avril_Lavigne_and_eleven_Brazilian_children.jpg
+- Ana Ivanovic: https://commons.wikimedia.org/wiki/File:Ana-ivanovic.jpg

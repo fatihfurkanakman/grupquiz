@@ -1,11 +1,11 @@
 {
   "mode": "bracket",
   "title": "Hottest celebrity (women)",
-  "description": "128 famous women, one matchup at a time. Vote until one champion is left.",
+  "description": "136 famous women, one matchup at a time. Vote until one champion is left.",
   "settings": {
     "timeLimit": 15,
     "showVotes": true,
-    "size": 128
+    "size": 136
   },
   "items": [
     {"name": "Angelina Jolie", "image": "quizzes/images/hottest-women/angelina-jolie.jpg"},
@@ -135,6 +135,14 @@
     {"name": "Maria Menounos", "image": "quizzes/images/hottest-women/maria-menounos.jpg"},
     {"name": "Julianne Hough", "image": "quizzes/images/hottest-women/julianne-hough.jpg"},
     {"name": "Freida Pinto", "image": "quizzes/images/hottest-women/freida-pinto.jpg"},
-    {"name": "Kelly Hu", "image": "quizzes/images/hottest-women/kelly-hu.jpg"}
+    {"name": "Kelly Hu", "image": "quizzes/images/hottest-women/kelly-hu.jpg"},
+    {"name": "Anitta", "image": "quizzes/images/hottest-women/anitta.jpg"},
+    {"name": "Jang Wonyoung (IVE)", "image": "quizzes/images/hottest-women/jang-wonyoung-ive.jpg"},
+    {"name": "Michelle Rodriguez", "image": "quizzes/images/hottest-women/michelle-rodriguez.jpg"},
+    {"name": "Avril Lavigne", "image": "quizzes/images/hottest-women/avril-lavigne.jpg"},
+    {"name": "Becky Lynch"},
+    {"name": "Ana Ivanovic", "image": "quizzes/images/hottest-women/ana-ivanovic.jpg"},
+    {"name": "Amber Heard"},
+    {"name": "Kendall Jenner"}
   ]
 }
