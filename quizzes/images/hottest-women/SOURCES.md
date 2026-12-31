@@ -1,0 +1,132 @@
+# Picture sources
+
+All files are tagged public domain or CC0 on Wikimedia Commons. Cropped and resized.
+
+- Angelina Jolie: https://commons.wikimedia.org/wiki/File:Angelina_Jolie_Director_cropped.jpg
+- Lady Gaga: https://commons.wikimedia.org/wiki/File:President_Joe_Biden_greets_Lady_Gaga%2C_September_13%2C_2023_%28cropped%29.jpg
+- Beyoncé: https://commons.wikimedia.org/wiki/File:Beyonce_cropped.jpg
+- Rihanna: https://commons.wikimedia.org/wiki/File:Rihanna_Cologne_2013_05_%28cropped%29.jpg
+- Taylor Swift: https://commons.wikimedia.org/wiki/File:Travis_Kelce_and_Taylor_Swift_at_Knicks_v_Cavs_%2855290516231%29.jpg
+- Selena Gomez: https://commons.wikimedia.org/wiki/File:Selena_Gomez_at_White_House.jpg
+- Pamela Anderson: https://commons.wikimedia.org/wiki/File:Pamela-Anderson-040929.jpg
+- Zoe Saldaña: https://commons.wikimedia.org/wiki/File:Zoe_Saldana_at_82nd_Academy_Awards_%28cropped%29.jpg
+- Penélope Cruz: https://commons.wikimedia.org/wiki/File:Pen%C3%A9lope_Cruz_%40_2010_Academy_Awards_%28cropped%29.jpg
+- Julia Roberts: https://commons.wikimedia.org/wiki/File:Julia_Roberts_in_May_2002_cropped.jpg
+- Megan Fox: https://commons.wikimedia.org/wiki/File:Megan_Fox_2019_%28cropped%29.jpg
+- Jessica Alba: https://commons.wikimedia.org/wiki/File:Jessica_Alba_2024.jpg
+- Kristen Stewart: https://commons.wikimedia.org/wiki/File:Kristen_Stewart_%40_2010_Academy_Awards_%28cropped%29.jpg
+- Ariana Grande: https://commons.wikimedia.org/wiki/File:Ariana_Grande_-_The_Honeymoon_Tour_Live_Jakarta_%283%29_%28cropped%29.jpg
+- Jessica Biel: https://commons.wikimedia.org/wiki/File:Jessica_Biel_2005_050716-N-0902H-032_%28cropped%29.jpg
+- Jennifer Lawrence: https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence_in_2016.jpg
+- Kerry Washington: https://commons.wikimedia.org/wiki/File:Kerry_Washington_in_2024_%28cropped%29.jpg
+- Halle Berry: https://commons.wikimedia.org/wiki/File:Halle_Berry_2023_%28cropped%29.jpg
+- Charlize Theron: https://commons.wikimedia.org/wiki/File:Charlize_Theron_%40_2010_Academy_Awards_%28cropped%29.jpg
+- Zendaya: https://commons.wikimedia.org/wiki/File:Zendaya_2026_%28cropped%29.jpg
+- Margot Robbie: https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg
+- Dua Lipa: https://commons.wikimedia.org/wiki/File:Dua_Lipa_VOA_interview_2021.jpg
+- Brie Larson: https://commons.wikimedia.org/wiki/File:Brie_Larson_at_Edwards_Air_Force_Base.png
+- Jennifer Aniston: https://commons.wikimedia.org/wiki/File:Jennifer_Aniston_2011_%28cropped%29.jpg
+- Shakira: https://commons.wikimedia.org/wiki/File:Shakira_at_Obama_Inaugural_%28cropped%29.jpg
+- Scarlett Johansson: https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_in_Kuwait_02_%28square%29.jpg
+- Natalie Portman: https://commons.wikimedia.org/wiki/File:Natalie_Portman_%2883rd_Academy_Awards%29_cropped.jpg
+- Jennifer Lopez: https://commons.wikimedia.org/wiki/File:210120-D-WD757-1975_-_Jennifer_Lopez_at_the_US_Capitol_%2850860511978%29.jpg
+- Katy Perry: https://commons.wikimedia.org/wiki/File:Katy_Perry_DNC_July_2016_%28cropped%29.jpg
+- Britney Spears: https://commons.wikimedia.org/wiki/File:Britney_Spears_NFL_Kickoff_2003_%28cropped%29.jpg
+- Lana Del Rey: https://commons.wikimedia.org/wiki/File:Lana_del_rey_in_2012.jpg
+- Mariah Carey: https://commons.wikimedia.org/wiki/File:Mariah_Carey3_Edwards_Dec_1998_cropped.jpg
+- Demi Lovato: https://commons.wikimedia.org/wiki/File:Demi_Lovato_May_2013.jpg
+- Christina Aguilera: https://commons.wikimedia.org/wiki/File:Christina_Aguilera_2012_%28Cropped%29.jpg
+- Paris Hilton: https://commons.wikimedia.org/wiki/File:Paris_Hilton_at_the_US_Capitol_%28cropped%29.jpg
+- Hilary Duff: https://commons.wikimedia.org/wiki/File:Hilary_Duff_at_Heart_Truth_2009_%28cropped2%29.jpg
+- Jessica Simpson: https://commons.wikimedia.org/wiki/File:Jessica_Simpson.jpg
+- Kim Kardashian: https://commons.wikimedia.org/wiki/File:Kim_Kardashian_2010.jpg
+- Carrie Underwood: https://commons.wikimedia.org/wiki/File:Carrie_Underwood_in_Iraq.jpg
+- Kate Upton: https://commons.wikimedia.org/wiki/File:Kate_Upton_2011-02-16.jpg
+- Olivia Rodrigo: https://commons.wikimedia.org/wiki/File:Olivia_Rodrigo_with_Dr_Fauci_3_%28cropped%29.png
+- Zara Larsson: https://commons.wikimedia.org/wiki/File:Zara_Larsson_Midnight_Sun_European_Tour.jpg
+- Alicia Keys: https://commons.wikimedia.org/wiki/File:Alicia_Keys.jpg
+- Nicki Minaj: https://commons.wikimedia.org/wiki/File:Nicki_Minaj_in_January_2026_%28cropped%29.jpg
+- Gwen Stefani: https://commons.wikimedia.org/wiki/File:Gwen_Stefani_at_US-Italy_State_Dinner_%28cropped%29.jpg
+- Tate McRae: https://commons.wikimedia.org/wiki/File:TMRKiaForum_%28cropped%29.jpg
+- Madonna: https://commons.wikimedia.org/wiki/File:Madonna_Celebration_Tour_2023_NYC_%2853398716370%29_%28cropped%29.jpg
+- Grace Kelly: https://commons.wikimedia.org/wiki/File:Grace_Kelly_1954_%28cropped%29.jpg
+- Marilyn Monroe: https://commons.wikimedia.org/wiki/File:Marilyn_Monroe%2C_Photoplay_1953_%28cropped%29.jpg
+- Elizabeth Taylor: https://commons.wikimedia.org/wiki/File:Taylor%2C_Elizabeth_posed.jpg
+- Sophia Loren: https://commons.wikimedia.org/wiki/File:Sophia_Loren_-_1959.jpg
+- Brigitte Bardot: https://commons.wikimedia.org/wiki/File:Tradita_-_Brigitte_Bardot_%28cropped%29.png
+- Trish Stratus: https://commons.wikimedia.org/wiki/File:TrishStratusfree.jpg
+- Jane Fonda: https://commons.wikimedia.org/wiki/File:Jane_Fonda_1963.jpg
+- Rita Hayworth: https://commons.wikimedia.org/wiki/File:Rita_Hayworth_1942_cropped.jpg
+- Audrey Hepburn: https://commons.wikimedia.org/wiki/File:Audrey_Hepburn_Roman_Holiday_cropped.jpg
+- Maria Sharapova: https://commons.wikimedia.org/wiki/File:Maria_Sharapova_in_August_2006.jpg
+- Cher: https://commons.wikimedia.org/wiki/File:Cher_in_1966%2C_Holland_%28cropped%29.jpg
+- Farrah Fawcett: https://commons.wikimedia.org/wiki/File:Farrah_Fawcett_1977.JPG
+- Claudia Cardinale: https://commons.wikimedia.org/wiki/File:Claudia_Cardinale_Miss_Italia_1965_%28cropped%29.jpg
+- Anna Kournikova: https://commons.wikimedia.org/wiki/File:Anna_Kournikova_DF-SD-04-04709_%28cropped%29.jpg
+- Hedy Lamarr: https://commons.wikimedia.org/wiki/File:Hedy_Lamarr_in_Dishonored_Lady_1.jpg
+- Bettie Page: https://commons.wikimedia.org/wiki/File:Bettie_Page_Klaw_1.jpg
+- Ava Gardner: https://commons.wikimedia.org/wiki/File:Ava_Gardner_barefoot_contessa_crop.jpg
+- Raquel Welch: https://commons.wikimedia.org/wiki/File:Raquel_Welch_in_Kansas_City_Bomber.jpg
+- Alex Morgan: https://commons.wikimedia.org/wiki/File:Alex_Morgan_2019.jpg
+- Lynda Carter: https://commons.wikimedia.org/wiki/File:Lynda_Carter_Wonder_Woman.JPG
+- Whitney Houston: https://commons.wikimedia.org/wiki/File:Whitney_Houston_Welcome_Heroes_7_cropped.JPEG
+- Liv Morgan: https://commons.wikimedia.org/wiki/File:Liv_Morgan_Jan_2023_%28cropped%29.jpg
+- Michelle Yeoh: https://commons.wikimedia.org/wiki/File:Michelle_Yeoh_%282023%29.jpg
+- Olivia Culpo: https://commons.wikimedia.org/wiki/File:Miss_Universe_Olivia_Culpo_in_2013_%28cropped%29.jpg
+- Pokimane: https://commons.wikimedia.org/wiki/File:Pokimane_at_the_Creator_Economy_Caucus_launch%2C_2025_%28cropped%29.jpg
+- Alyssa Milano: https://commons.wikimedia.org/wiki/File:Alyssa_Milano_Liberty.jpg
+- Brooke Shields: https://commons.wikimedia.org/wiki/File:Brooke_Shields_cropped.jpg
+- Meghan Markle: https://commons.wikimedia.org/wiki/File:Meghan_Markle_2014_%28cropped%29.jpg
+- Aryna Sabalenka: https://commons.wikimedia.org/wiki/File:Aryna_Sabalenka_Trophy_US_Open_2024_%28cropped%29.jpg
+- Victoria Beckham: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Chats_With_Singer_Beckham_During_London_Fashion_Week_Reception_at_Winfield_House_%2821525050285%29.jpg
+- Laverne Cox: https://commons.wikimedia.org/wiki/File:Laverne_Cox_at_L.A.%27s_Families_Belong_Together_March_%28cropped%29.jpg
+- Simone Biles: https://commons.wikimedia.org/wiki/File:Simone_Biles_in_2024.jpg
+- Serena Williams: https://commons.wikimedia.org/wiki/File:Serena_Williams%2C_Family_Circle_Cup_2008.jpg
+- Sandra Bullock: https://commons.wikimedia.org/wiki/File:Leno_sandra_bullock.jpg
+- Mila Kunis: https://commons.wikimedia.org/wiki/File:Mila_Kunis_2011.jpg
+- Nicole Kidman: https://commons.wikimedia.org/wiki/File:NicoleKidmanGoldenCompass2007.jpg
+- Demi Moore: https://commons.wikimedia.org/wiki/File:Demi_Moore_2024.jpg
+- Sharon Stone: https://commons.wikimedia.org/wiki/File:Sharon_Stone_at_the_United_States_Embassy_Berlin_during_Berlinale_2024_%28cropped%29.jpg
+- Priyanka Chopra: https://commons.wikimedia.org/wiki/File:Priyanka_Chopra_at_Reliance_Digital.JPG
+- Kareena Kapoor Khan: https://commons.wikimedia.org/wiki/File:Kareena_Kapoor_Khan_for_Dance_India_Dance_%282019%29.jpg
+- Gal Gadot: https://commons.wikimedia.org/wiki/File:Sam_Grundwerg_and_actress_Gal_Gadot.jpg
+- Eva Green: https://commons.wikimedia.org/wiki/File:Eva_Green_TCAWinterPress_janvier2011.jpg
+- Emily Blunt: https://commons.wikimedia.org/wiki/File:Emily_Blunt_2026.jpg
+- Léa Seydoux: https://commons.wikimedia.org/wiki/File:L%C3%A9a_Seydoux_2024_%28cropped%29.jpg
+- Elizabeth Olsen: https://commons.wikimedia.org/wiki/File:Elizabeth_Olsen_in_Paris_Fashion_Week_-_Jacquemus_Show.jpg
+- Ana de Armas: https://commons.wikimedia.org/wiki/File:Ana_de_Armas_2025.jpg
+- Sydney Sweeney: https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_in_77th_Primetime_Emmy_Awards.jpg
+- Emma Stone: https://commons.wikimedia.org/wiki/File:Emma_Stone_at_Venice_Film_Festival_for_%22Bugonia%22.jpg
+- Jessica Chastain: https://commons.wikimedia.org/wiki/File:Jessica_Chastain_TIFF_2015.jpg
+- Emilia Clarke: https://commons.wikimedia.org/wiki/File:Emilia_Clarke_at_the_2023_Harper%27s_Bazaar_Women_of_the_Year_Awards_%28cropped%29.jpg
+- Marion Cotillard: https://commons.wikimedia.org/wiki/File:Marion_Cotillard_tapis_rouge_c.jpg
+- Kaley Cuoco: https://commons.wikimedia.org/wiki/File:Kaley_Cuoco-Sweeting_January_2015.jpg
+- Adriana Lima: https://commons.wikimedia.org/wiki/File:Adriana_Lima_visited_Guantanamo%2C_with_other_Victoria%27s_Secret_models%2C_in_December_2007_%28cropped%29.jpg
+- Rosalía: https://commons.wikimedia.org/wiki/File:Rosalia_Lux_Tour_Milan_1.jpeg
+- Gigi Hadid: https://commons.wikimedia.org/wiki/File:Gigi_Hadid_Backstage_at_Prada_FW20.jpg
+- Shania Twain: https://commons.wikimedia.org/wiki/File:Shania_Twain_2022.jpg
+- Cara Delevingne: https://commons.wikimedia.org/wiki/File:Cara_Delevingne_September_2014_%28cropped%29.jpg
+- Jennie (BLACKPINK): https://commons.wikimedia.org/wiki/File:Jennie_Kim_2026_stage_%28cropped_version%29.png
+- Doja Cat: https://commons.wikimedia.org/wiki/File:Doja_Cat_Planet_Her_Day_Party_1_%28cropped%29.jpg
+- Heidi Klum: https://commons.wikimedia.org/wiki/File:Heidi_Klum_in_John_Galliano.jpg
+- Pam Grier: https://commons.wikimedia.org/wiki/File:Pam_Grier_in_1979_by_Harry_Langdon.jpg
+- Ronda Rousey: https://commons.wikimedia.org/wiki/File:Rousey_plane_%28cropped%29.jpg
+- Hande Erçel: https://commons.wikimedia.org/wiki/File:Ande_Ercel_at_Four_Seasons_Moscow_for_Two_Worlds_One_Wish_-_25_November_2025.jpg
+- Nancy Ajram: https://commons.wikimedia.org/wiki/File:Nancy_Ajram.jpg
+- Jenna Jameson: https://commons.wikimedia.org/wiki/File:Jenna_Jameson_Penny_Drake_Zombie_Strippers.jpg
+- Holly Madison: https://commons.wikimedia.org/wiki/File:Holly_Madison_%2824126137872%29.jpg
+- Alexis Texas: https://commons.wikimedia.org/wiki/File:Alexis_Texas_Star_and_actress.jpg
+- Nikki Benz: https://commons.wikimedia.org/wiki/File:NikkiBenz.JPG
+- Dita Von Teese: https://commons.wikimedia.org/wiki/File:Dita_Von_Teese_in_Zac_Posen.jpg
+- Evangeline Lilly: https://commons.wikimedia.org/wiki/File:Evangeline_lilly_comiccon_2013.jpg
+- Alexa Bliss: https://commons.wikimedia.org/wiki/File:Alexa_Bliss_SmackDown_Women%27s_Champion_2016.jpg
+- Rashmika Mandanna: https://commons.wikimedia.org/wiki/File:Mandanna_promoting_Chhaava_in_2025.jpg
+- Miley Cyrus: https://commons.wikimedia.org/wiki/File:170526-N-EO381-052_Miley_Cyrus_on_Today_show_%28cropped%29.jpg
+- Olivia Munn: https://commons.wikimedia.org/wiki/File:Olivia_Munn_at_85th_Academy_Awards_%28cropped%29.jpg
+- Danica Patrick: https://commons.wikimedia.org/wiki/File:Danica_Patrick_2025_%28cropped%29.jpg
+- Diane Kruger: https://commons.wikimedia.org/wiki/File:Diane_Kruger_%40_2010_Academy_Awards_%28cropped%29.jpg
+- Liv Tyler: https://commons.wikimedia.org/wiki/File:Liv_Tyler.jpg
+- Maria Menounos: https://commons.wikimedia.org/wiki/File:Maria_Menounos%2C_As_Sayliyah_2008_%28cropped%29.jpg
+- Julianne Hough: https://commons.wikimedia.org/wiki/File:Julianne_Hough_in_Swarovski_1_%28cropped%29.jpg
+- Freida Pinto: https://commons.wikimedia.org/wiki/File:Freida_Pinto_Goa_2010_%28cropped%29.jpg
+- Kelly Hu: https://commons.wikimedia.org/wiki/File:Kelly_Hu_cropped.jpg
